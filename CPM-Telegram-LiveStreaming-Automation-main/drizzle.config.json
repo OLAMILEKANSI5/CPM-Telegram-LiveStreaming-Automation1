@@ -1,0 +1,7 @@
+{
+  "dialect": "postgresql",
+  "schema": "./src/db/schema.ts",
+  "dbCredentials": {
+    "url": "postgresql://postgres:nCahhOHtzBDHJmHRTbtEBWUIBSZLxRPQ@tokaido.proxy.rlwy.net:57520/railway"
+  }
+}
